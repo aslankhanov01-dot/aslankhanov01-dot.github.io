@@ -3,7 +3,7 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="Learn more about the person behind this SITE 1101 portfolio.">
+    <meta name="description" content="Explore Aslan Khanmammadov's education, skills, languages, and interests through an interactive player profile.">
     <meta name="theme-color" content="#f5f7fb">
     <title>About | My Portfolio</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -15,6 +15,7 @@
     <link rel="stylesheet" href="assets/css/pages/about.css">
     <script src="assets/js/nav.js" defer></script>
     <script src="assets/js/main.js" defer></script>
+    <script type="module" src="assets/js/about-game.js"></script>
   </head>
   <body>
     <a class="skip-link" href="#main-content">Skip to content</a>
@@ -32,28 +33,94 @@
       </nav>
     </header>
 
-    <main id="main-content" class="page-main container">
+    <main id="main-content" class="page-main container about-game">
       <header class="page-heading">
-        <p class="eyebrow">A LITTLE INTRODUCTION</p>
-        <h1>About <span>me.</span></h1>
-        <p class="page-lead">A place to introduce myself, my interests, and what I hope to learn.</p>
+        <p class="eyebrow">PLAYER PROFILE · ADA UNIVERSITY</p>
+        <h1>My <span>progress log.</span></h1>
+        <p class="page-lead">Explore the map, open a quest, and earn XP as you get to know me.</p>
       </header>
-      <section class="about-layout" aria-labelledby="about-title">
-        <div class="profile-frame">
-          <img src="assets/images/pp.jpeg" alt="Portrait of the portfolio owner">
-          <span class="profile-caption">A portrait of me</span>
+
+      <section class="player-card" aria-labelledby="player-name">
+        <div class="player-portrait-frame">
+          <img src="assets/images/pp.jpeg" alt="Portrait of Aslan Khanmammadov">
+          <span class="portrait-stamp" aria-hidden="true">AK</span>
         </div>
-        <div class="about-copy">
-          <p class="eyebrow">HELLO THERE</p>
-          <h2 id="about-title">I’m the person behind this portfolio.</h2>
-          <p>I’m a student in SITE 1101, Principles of Information Systems. I’m interested in how technology, people, and ideas come together to solve real problems.</p>
-          <p>This portfolio is a small snapshot of my learning journey. I’ll add more about my background, interests, and goals as the course progresses.</p>
-          <div class="about-note">
-            <span aria-hidden="true">✳</span>
-            <p><strong>Currently learning</strong><br>How information systems shape the world around us.</p>
+        <div class="player-details">
+          <p class="eyebrow">PLAYER 001 · AZERBAIJAN</p>
+          <h2 id="player-name">Aslan Khanmammadov</h2>
+          <p class="player-title">Information Technology student at ADA University</p>
+          <div class="level-line">
+            <span class="level-label">LEVEL <strong id="player-level">1</strong></span>
+            <span class="xp-label" id="xp-label">0 / 100 XP</span>
           </div>
+          <div class="xp-track" id="xp-progress" role="progressbar" aria-label="Quest experience" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" aria-valuetext="0 of 100 XP">
+            <span class="xp-fill" id="xp-fill"></span>
+          </div>
+          <p class="player-hint">Every first-time quest clear earns 25 XP. Your progress saves on this device.</p>
+        </div>
+        <div class="player-rank" aria-hidden="true">
+          <span>ADA</span>
+          <strong>IT</strong>
+          <span>ADVENTURER</span>
         </div>
       </section>
+
+      <section class="quest-section" aria-labelledby="quest-title">
+        <div class="section-heading quest-heading">
+          <div>
+            <p class="eyebrow">CHOOSE YOUR NEXT CHECKPOINT</p>
+            <h2 id="quest-title">Quest Map</h2>
+          </div>
+          <span class="map-coordinate" aria-hidden="true">40°24′N · 49°52′E</span>
+        </div>
+        <div class="quest-map">
+          <div class="quest-route" aria-hidden="true"></div>
+          <div class="quest-grid" id="quest-grid"></div>
+        </div>
+        <p class="game-status" id="game-status" role="status" aria-live="polite">Choose a node to open its dossier. First visits earn XP.</p>
+      </section>
+
+      <section class="skill-section" aria-labelledby="skill-title">
+        <div class="section-heading">
+          <p class="eyebrow">THE LOADOUT</p>
+          <h2 id="skill-title">Skill tree</h2>
+          <p class="section-intro">Skills I’m building and bringing to every new challenge.</p>
+        </div>
+        <div class="skill-tree" id="skill-tree"></div>
+      </section>
+
+      <section class="trophy-section" aria-labelledby="trophy-title">
+        <div class="section-heading">
+          <p class="eyebrow">PROOF OF EXPLORATION</p>
+          <h2 id="trophy-title">Trophy shelf</h2>
+        </div>
+        <ul class="trophy-shelf" id="trophy-shelf" aria-live="polite"></ul>
+      </section>
+
+      <section class="completion-banner" id="completion-banner" aria-labelledby="completion-title" hidden>
+        <div class="completion-mark" aria-hidden="true">✦</div>
+        <div>
+          <p class="eyebrow">MAP COMPLETE · LEVEL MAX</p>
+          <h2 id="completion-title">Every corner explored.</h2>
+          <p>You found every checkpoint. Thanks for taking the tour—there’s more to come.</p>
+          <a class="button button-primary resume-link" href="assets/resume.pdf" download>Download my resume <span aria-hidden="true">↓</span></a>
+        </div>
+      </section>
+
+      <div class="progress-controls">
+        <p>Progress is stored locally in this browser.</p>
+        <button class="reset-button" id="reset-progress" type="button">Reset progress</button>
+      </div>
+
+      <dialog class="quest-dialog" id="quest-dialog" aria-labelledby="dialog-title">
+        <div class="confetti-layer" id="confetti-layer" aria-hidden="true"></div>
+        <button class="dialog-close" id="dialog-close" type="button" aria-label="Close quest details">×</button>
+        <p class="eyebrow" id="dialog-kicker">QUEST DOSSIER</p>
+        <h2 id="dialog-title"></h2>
+        <p class="dialog-summary" id="dialog-summary"></p>
+        <dl class="quest-details" id="dialog-details"></dl>
+        <p class="dialog-reward" id="dialog-reward"></p>
+      </dialog>
     </main>
 
     <footer class="site-footer">

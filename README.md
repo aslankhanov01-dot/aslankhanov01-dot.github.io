@@ -23,11 +23,13 @@ assets/
   images/
     pp.jpeg
   js/
+    about-data.js
+    about-game.js
     main.js
     nav.js
 ```
 
-Add your portrait at `assets/images/pp.jpeg`. Replace `[USERNAME]` and `[REPO]` in the GitHub links with your account and repository, and personalize the sample text before publishing.
+The About page includes a quest-based player profile; quest progress is saved in browser local storage. Add your portrait at `assets/images/pp.jpeg` and your PDF at `assets/resume.pdf` to enable the profile image and resume download. Replace `[USERNAME]` and `[REPO]` in the GitHub links with your account and repository before publishing.
 
 ## Preview locally
 
