@@ -1,0 +1,77 @@
+.about-layout {
+  display: grid;
+  align-items: center;
+  gap: 2.5rem;
+}
+
+.profile-frame {
+  position: relative;
+  width: min(100%, 24rem);
+  margin-inline: auto;
+  padding: 0.75rem;
+  border: 1px solid var(--color-border);
+  border-radius: 1.25rem;
+  background: var(--color-surface);
+  box-shadow: var(--shadow-card);
+}
+
+.profile-frame img {
+  width: 100%;
+  aspect-ratio: 0.9;
+  border-radius: 0.85rem;
+  background: var(--color-surface-soft);
+  color: var(--color-muted);
+  object-fit: cover;
+  text-align: center;
+}
+
+.profile-caption {
+  display: block;
+  padding: 0.7rem 0.35rem 0.1rem;
+  color: var(--color-muted);
+  font-size: 0.78rem;
+}
+
+.about-copy h2 {
+  max-width: 16ch;
+  margin-bottom: 1rem;
+}
+
+.about-copy > p:not(.eyebrow) {
+  max-width: 39rem;
+  color: var(--color-muted);
+}
+
+.about-note {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.9rem;
+  margin-top: 1.7rem;
+  padding: 1rem;
+  border: 1px solid var(--color-border);
+  border-radius: 0.85rem;
+  background: var(--color-surface);
+}
+
+.about-note > span {
+  color: var(--color-primary);
+  font-size: 1.5rem;
+  line-height: 1;
+}
+
+.about-note p {
+  margin: 0;
+  color: var(--color-muted);
+  font-size: 0.88rem;
+}
+
+.about-note strong {
+  color: var(--color-text);
+}
+
+@media (min-width: 760px) {
+  .about-layout {
+    grid-template-columns: minmax(15rem, 0.8fr) minmax(0, 1.2fr);
+    gap: 5rem;
+  }
+}

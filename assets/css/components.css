@@ -1,0 +1,175 @@
+.eyebrow {
+  margin-bottom: 0.75rem;
+  color: var(--color-primary);
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  line-height: 1.5;
+}
+
+.button {
+  display: inline-flex;
+  min-height: 3.25rem;
+  align-items: center;
+  justify-content: center;
+  gap: 0.7rem;
+  padding: 0.8rem 1.15rem;
+  border: 1px solid transparent;
+  border-radius: 0.7rem;
+  font-size: 0.92rem;
+  font-weight: 700;
+  text-decoration: none;
+  transition: transform 160ms ease, background-color 160ms ease;
+}
+
+.button:hover {
+  transform: translateY(-2px);
+}
+
+.button-primary {
+  background: var(--color-primary);
+  color: #ffffff;
+}
+
+.button-primary:hover {
+  background: var(--color-primary-strong);
+}
+
+@media (prefers-color-scheme: dark) {
+  .button-primary {
+    color: #15132b;
+  }
+}
+
+.text-link {
+  color: var(--color-text);
+  font-size: 0.92rem;
+  font-weight: 700;
+  text-decoration-color: var(--color-primary);
+  text-underline-offset: 0.3rem;
+}
+
+.preview-card,
+.project-card {
+  overflow: hidden;
+  border: 1px solid var(--color-border);
+  border-radius: 1rem;
+  background: var(--color-surface);
+  box-shadow: var(--shadow-card);
+}
+
+.preview-card {
+  position: relative;
+  display: block;
+  min-height: 13.5rem;
+  padding: 1.5rem;
+  text-decoration: none;
+  transition: transform 180ms ease, border-color 180ms ease;
+}
+
+.preview-card:hover {
+  transform: translateY(-4px);
+  border-color: var(--color-primary);
+}
+
+.card-number {
+  display: block;
+  margin-bottom: 1.5rem;
+  color: var(--color-primary);
+  font-size: 0.76rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+}
+
+.preview-card h3 {
+  margin-bottom: 0.5rem;
+  font-size: 1.3rem;
+}
+
+.preview-card p {
+  max-width: 23rem;
+  margin-bottom: 0;
+  color: var(--color-muted);
+  font-size: 0.92rem;
+}
+
+.card-arrow {
+  position: absolute;
+  right: 1.5rem;
+  bottom: 1.4rem;
+  color: var(--color-primary);
+  font-size: 1.2rem;
+}
+
+.project-card {
+  display: flex;
+  flex-direction: column;
+}
+
+.project-visual {
+  position: relative;
+  display: flex;
+  min-height: 12rem;
+  align-items: flex-start;
+  justify-content: space-between;
+  overflow: hidden;
+  padding: 1.25rem;
+  color: #252348;
+}
+
+.project-visual > span:first-child {
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+}
+
+.visual-systems {
+  background: linear-gradient(135deg, #d7f36a, #a5e4d5);
+}
+
+.visual-ideas {
+  background: linear-gradient(135deg, #dedbff, #f8cce8);
+}
+
+.visual-shape {
+  align-self: center;
+  margin-right: 1rem;
+  font-size: 5rem;
+}
+
+.project-content {
+  flex: 1;
+  padding: 1.5rem;
+}
+
+.project-content h2 {
+  margin-bottom: 0.7rem;
+  font-size: 1.45rem;
+}
+
+.project-content > p:not(.eyebrow) {
+  color: var(--color-muted);
+  font-size: 0.92rem;
+}
+
+.tag-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-top: 1.25rem;
+}
+
+.tag-list span {
+  padding: 0.35rem 0.65rem;
+  border-radius: 99px;
+  background: var(--color-surface-soft);
+  color: var(--color-muted);
+  font-size: 0.72rem;
+  font-weight: 600;
+}
+
+@media (min-width: 720px) {
+  .preview-card {
+    padding: 1.8rem;
+  }
+}
