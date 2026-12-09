@@ -43,7 +43,7 @@
   text-align: center;
 }
 
-.player-portrait-frame.is-photo-missing {
+.player-portrait-frame.is-image-missing {
   display: grid;
   place-items: center;
   border: 1px solid var(--color-border);
@@ -52,7 +52,7 @@
   box-shadow: var(--shadow-card);
 }
 
-.player-portrait-frame.is-photo-missing::before {
+.player-portrait-frame.is-image-missing::before {
   color: var(--color-primary);
   content: "AK";
   font-family: var(--font-heading);
@@ -61,7 +61,7 @@
   letter-spacing: -0.08em;
 }
 
-.player-portrait-frame.is-photo-missing .portrait-stamp {
+.player-portrait-frame.is-image-missing .portrait-stamp {
   display: none;
 }
 
@@ -178,14 +178,6 @@
 .skill-section,
 .trophy-section {
   padding-top: 4.5rem;
-}
-
-.section-heading {
-  margin-bottom: 1.3rem;
-}
-
-.section-heading h2 {
-  margin-bottom: 0.35rem;
 }
 
 .section-intro {
@@ -438,10 +430,6 @@
   border-radius: 0.8rem;
   background: var(--color-surface);
   transition: border-color 200ms ease, opacity 200ms ease;
-}
-
-.trophy-item.is-locked {
-  opacity: 0.62;
 }
 
 .trophy-item.is-earned {

@@ -45,21 +45,8 @@ if (
 ) {
   const knownNodeIds = new Set(aboutGameData.nodes.map((node) => node.id));
   const questButtons = new Map();
-  const profilePhoto = document.querySelector(".player-portrait-frame img");
   let progress = loadProgress();
   let returnFocusTo = null;
-
-  if (profilePhoto) {
-    const showPhotoFallback = () => {
-      profilePhoto.hidden = true;
-      profilePhoto.parentElement.classList.add("is-photo-missing");
-    };
-
-    profilePhoto.addEventListener("error", showPhotoFallback, { once: true });
-    if (profilePhoto.complete && profilePhoto.naturalWidth === 0) {
-      showPhotoFallback();
-    }
-  }
 
   renderQuestNodes();
   renderSkillTree();
@@ -100,6 +87,7 @@ if (
         return { visited: [] };
       }
 
+      // Ignore saved quest IDs that no longer exist in the current data.
       return {
         visited: [...new Set(parsed.visited.filter((id) => knownNodeIds.has(id)))]
       };

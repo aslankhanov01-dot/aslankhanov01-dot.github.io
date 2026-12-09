@@ -45,7 +45,14 @@
 }
 
 .project-card {
+  display: flex;
+  flex-direction: column;
   min-width: 0;
+  overflow: hidden;
+  border: 1px solid var(--color-border);
+  border-radius: 1rem;
+  background: var(--color-surface);
+  box-shadow: var(--shadow-card);
   transition: transform 200ms ease, border-color 200ms ease, box-shadow 200ms ease;
 }
 

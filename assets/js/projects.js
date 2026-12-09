@@ -39,6 +39,7 @@ if (
     }
   });
   videoDialog.addEventListener("close", () => {
+    // Unloading the iframe stops playback after the dialog closes.
     projectVideo.removeAttribute("src");
     if (returnFocusTo?.isConnected) {
       returnFocusTo.focus();

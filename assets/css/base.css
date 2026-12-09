@@ -57,6 +57,10 @@ svg {
   max-width: 100%;
 }
 
+img[data-image-fallback][hidden] {
+  display: none !important;
+}
+
 a {
   color: inherit;
 }
