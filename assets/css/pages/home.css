@@ -1,179 +1,182 @@
 .hero {
   display: grid;
   align-items: center;
-  gap: 2.5rem;
-  padding-block: 4rem 4.5rem;
+  gap: 2rem;
+  padding-block: 3.5rem 4rem;
+  animation: fade-up 650ms ease-out both;
 }
 
 .hero-copy {
-  max-width: 650px;
+  max-width: 40rem;
 }
 
 .hero .eyebrow {
-  margin-bottom: 1rem;
+  margin-bottom: 0.9rem;
 }
 
 .hero h1 {
-  max-width: 11ch;
-  margin-bottom: 1.25rem;
+  max-width: 12ch;
+  margin-bottom: 0.9rem;
+  font-size: clamp(2.6rem, 11vw, 4.8rem);
 }
 
-.hero-summary {
-  max-width: 34rem;
-  margin-bottom: 1.75rem;
+.hero h1 span {
+  color: var(--color-primary);
+}
+
+.hero-title {
+  margin-bottom: 1.7rem;
   color: var(--color-muted);
-  font-size: 1.05rem;
+  font-size: clamp(1.05rem, 4vw, 1.3rem);
+  font-weight: 500;
 }
 
 .hero-actions {
   display: flex;
   flex-wrap: wrap;
-  align-items: center;
-  gap: 1.25rem;
+  gap: 0.8rem;
 }
 
-.hero-art {
-  position: relative;
-  display: grid;
-  min-height: 17rem;
-  place-items: center;
-  isolation: isolate;
+.button-secondary {
+  border-color: var(--color-border);
+  background: var(--color-surface);
+  color: var(--color-text);
 }
 
-.hero-orbit {
-  position: absolute;
-  z-index: -1;
-  width: min(74vw, 18rem);
-  aspect-ratio: 1;
-  border: 1px solid var(--color-border);
-  border-radius: 50%;
-}
-
-.orbit-two {
-  width: min(58vw, 14rem);
-  border-style: dashed;
-  transform: rotate(38deg);
-}
-
-.hero-card {
-  display: flex;
-  width: min(68vw, 15.5rem);
-  aspect-ratio: 0.95;
-  flex-direction: column;
-  justify-content: space-between;
-  padding: 1.4rem;
-  transform: rotate(-5deg);
-  border: 1px solid rgb(255 255 255 / 70%);
-  border-radius: 1.25rem;
-  background: linear-gradient(145deg, #665ddd, #928af4);
-  box-shadow: 0 24px 60px rgb(80 70 216 / 25%);
-  color: #ffffff;
-}
-
-.hero-card-mark {
-  font-size: 3rem;
-  line-height: 1;
-}
-
-.hero-card-label {
-  font-size: 0.67rem;
-  font-weight: 700;
-  letter-spacing: 0.14em;
-}
-
-.hero-card-note {
-  align-self: flex-end;
-  font-family: var(--font-heading);
-  font-size: 1rem;
-  font-weight: 700;
-}
-
-.hero-spark {
-  position: absolute;
-  color: var(--color-primary);
-}
-
-.spark-one {
-  top: 12%;
-  right: 8%;
-  font-size: 1.8rem;
-}
-
-.spark-two {
-  bottom: 12%;
-  left: 8%;
-  color: #8ea832;
-  font-size: 1.5rem;
-}
-
-.intro-strip {
+.button-secondary:hover {
   background: var(--color-surface-soft);
 }
 
-.intro-strip-inner {
-  display: flex;
-  min-height: 5rem;
-  align-items: center;
-  justify-content: space-between;
-  gap: 1rem;
+.hero-portrait-wrap {
+  position: relative;
+  width: min(76vw, 21rem);
+  margin: 0.5rem auto 0;
+  isolation: isolate;
 }
 
-.intro-strip p {
-  max-width: 38rem;
-  margin: 0;
-  font-family: var(--font-heading);
-  font-size: 0.95rem;
-  font-weight: 700;
-}
-
-.intro-strip span {
-  flex-shrink: 0;
+.hero-portrait {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  aspect-ratio: 0.9;
+  border: 0.55rem solid var(--color-surface);
+  border-radius: 48% 48% 1.5rem 1.5rem;
+  background: var(--color-surface-soft);
+  box-shadow: var(--shadow-card);
   color: var(--color-muted);
-  font-size: 0.75rem;
-  font-weight: 700;
+  object-fit: cover;
+  text-align: center;
 }
 
-.home-preview {
-  padding-block: 4.5rem 1rem;
+.portrait-accent {
+  position: absolute;
+  z-index: 0;
+  inset: 0.9rem -0.8rem -0.8rem 0.8rem;
+  border: 1px solid var(--color-primary);
+  border-radius: 48% 48% 1.5rem 1.5rem;
+  opacity: 0.55;
+}
+
+.home-section {
+  padding-block: 3.75rem 0.5rem;
 }
 
 .section-heading {
-  margin-bottom: 0.9rem;
+  margin-bottom: 1.2rem;
 }
 
 .section-heading h2 {
   margin-bottom: 0;
 }
 
-.section-description {
-  max-width: 38rem;
-  margin-bottom: 2rem;
-  color: var(--color-muted);
+.who-content {
+  max-width: 48rem;
+  padding-left: 1rem;
+  border-left: 3px solid var(--color-accent);
 }
 
-.preview-grid {
+.who-content p {
+  margin-bottom: 0;
+  color: var(--color-muted);
+  font-size: 1.02rem;
+  line-height: 1.85;
+}
+
+.interests-section {
+  padding-bottom: 1rem;
+}
+
+.interests-grid {
   display: grid;
   gap: 1rem;
+}
+
+.interest-card {
+  min-height: 12rem;
+}
+
+.interest-card .card-number {
+  margin-bottom: 1.2rem;
+}
+
+.interest-card h3 {
+  padding-right: 1rem;
+}
+
+.interest-card p {
+  max-width: 20rem;
+}
+
+.who-am-i {
+  animation: fade-up 650ms ease-out 100ms both;
+}
+
+.interests-section {
+  animation: fade-up 650ms ease-out 200ms both;
+}
+
+@keyframes fade-up {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
 }
 
 @media (min-width: 760px) {
   .hero {
     min-height: 35rem;
-    grid-template-columns: minmax(0, 1.15fr) minmax(17rem, 0.85fr);
-    gap: 2rem;
-    padding-block: 4rem 5rem;
+    grid-template-columns: minmax(0, 1.1fr) minmax(18rem, 0.9fr);
+    gap: 3rem;
+    padding-block: 3rem 4rem;
   }
 
-  .hero-art {
-    min-height: 24rem;
+  .hero-portrait-wrap {
+    width: min(100%, 22rem);
   }
 
-  .preview-grid {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
+  .home-section {
+    padding-top: 5rem;
+  }
+
+  .interests-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
     gap: 1.25rem;
   }
 
-  .home-preview {
-    padding-block: 6rem 2rem;
+  .interests-section {
+    padding-bottom: 1.5rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero,
+  .who-am-i,
+  .interests-section {
+    animation: none;
   }
 }
