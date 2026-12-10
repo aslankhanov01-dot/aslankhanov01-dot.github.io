@@ -40,8 +40,28 @@ export const aboutGameData = {
         { label: "Tech", value: "Programming, artificial intelligence, web development, and new technologies" },
         { label: "Off-screen", value: "Football and watching movies" }
       ]
+    },
+    {
+      id: "projects",
+      title: "Project Center",
+      icon: "◇",
+      summary: "A gateway to my project archive.",
+      details: [
+        { label: "Explore", value: "Visit the Projects page to browse my featured work." }
+      ],
+      href: "projects.html",
+      linkLabel: "Visit Projects"
     }
   ],
+  secretLocation: {
+    id: "secret-room",
+    title: "Secret Room",
+    icon: "✦",
+    summary: "A little reward for taking the scenic route.",
+    details: [
+      { label: "Discovery", value: "You found the hidden room. Curiosity is its own reward." }
+    ]
+  },
   skills: [
     { name: "Python", level: "Intermediate", branch: "Build" },
     { name: "HTML / CSS", level: "Beginner", branch: "Build" },
@@ -53,6 +73,7 @@ export const aboutGameData = {
     { id: "explorer", title: "Explorer", description: "Open your first quest.", icon: "✧", minNodes: 1 },
     { id: "curious-mind", title: "Curious Mind", description: "Explore two checkpoints.", icon: "◎", minNodes: 2 },
     { id: "skill-seeker", title: "Skill Seeker", description: "Find three checkpoints.", icon: "✳", minNodes: 3 },
-    { id: "completionist", title: "Completionist", description: "Clear every quest on the map.", icon: "♛", minNodes: 4 }
+    { id: "completionist", title: "Completionist", description: "Discover every main location.", icon: "♛", minNodes: 5 },
+    { id: "hidden-observer", title: "Hidden Observer", description: "Find the secret room.", icon: "✦", hidden: true }
   ]
 };

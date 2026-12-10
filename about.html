@@ -3,12 +3,12 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="Explore Aslan Khanmammadov's education, skills, languages, and interests through an interactive player profile.">
+    <meta name="description" content="Explore Aslan Khanmammadov's journey through a playable top-down pixel-art world with personal locations, collectibles, and a hidden secret.">
     <meta name="theme-color" content="#f5f7fb">
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="Aslan Khanmammadov | Portfolio">
-    <meta property="og:title" content="About | Aslan Khanmammadov">
-    <meta property="og:description" content="Explore Aslan's education, skills, languages, and interests through an interactive player profile.">
+    <meta property="og:title" content="Aslan’s World | About">
+    <meta property="og:description" content="Walk through Aslan's education, skills, languages, interests, and projects in a small interactive world.">
     <meta property="og:url" content="https://aslankhanov01-dot.github.io/about.html">
     <title>About | Aslan Khanmammadov</title>
     <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg">
@@ -43,90 +43,139 @@
     </header>
 
     <main id="main-content" class="page-main container about-game">
-      <header class="page-heading">
-        <p class="eyebrow">PLAYER PROFILE · ADA UNIVERSITY</p>
-        <h1>My <span>progress log.</span></h1>
-        <p class="page-lead">Explore the map, open a quest, and earn XP as you get to know me.</p>
+      <header class="world-heading">
+        <p class="eyebrow">A PERSONAL WORLD · ADA UNIVERSITY</p>
+        <h1>Aslan’s World <span>— Explore My Journey.</span></h1>
+        <p class="page-lead">Take a walk, meet the places that shaped my path, and find a secret tucked beyond the trails.</p>
       </header>
 
-      <section class="player-card" aria-labelledby="player-name">
-        <div class="player-portrait-frame">
-          <img src="assets/images/pp.jpg" alt="Portrait of Aslan Khanmammadov" data-image-fallback>
-          <span class="portrait-stamp" aria-hidden="true">AK</span>
+      <details class="quick-view" id="quick-view">
+        <summary><span class="quick-view-icon" aria-hidden="true">≡</span> Quick View <span class="quick-view-hint">Read my profile without playing</span></summary>
+        <div class="quick-view-grid">
+          <section aria-labelledby="quick-education">
+            <p class="eyebrow">EDUCATION</p>
+            <h2 id="quick-education">ADA University</h2>
+            <p>Bachelor's degree in Information Technology · 2026–present</p>
+          </section>
+          <section aria-labelledby="quick-skills">
+            <p class="eyebrow">SKILLS</p>
+            <h2 id="quick-skills">What I’m building</h2>
+            <ul>
+              <li>Python — Intermediate</li>
+              <li>HTML/CSS — Beginner</li>
+              <li>Microsoft Excel</li>
+              <li>Problem-solving and teamwork</li>
+            </ul>
+          </section>
+          <section aria-labelledby="quick-languages">
+            <p class="eyebrow">LANGUAGES</p>
+            <h2 id="quick-languages">Connecting with people</h2>
+            <p>Azerbaijani — Native · English — Intermediate</p>
+          </section>
+          <section aria-labelledby="quick-interests">
+            <p class="eyebrow">INTERESTS</p>
+            <h2 id="quick-interests">Beyond the classroom</h2>
+            <p>Programming, artificial intelligence, web development, new technologies, football, and movies.</p>
+          </section>
+          <section aria-labelledby="quick-projects">
+            <p class="eyebrow">PROJECTS</p>
+            <h2 id="quick-projects">Made along the way</h2>
+            <p>Visit the <a href="projects.html">project archive</a> to explore my featured work.</p>
+          </section>
         </div>
-        <div class="player-details">
-          <p class="eyebrow">PLAYER 001 · AZERBAIJAN</p>
-          <h2 id="player-name">Aslan Khanmammadov</h2>
-          <p class="player-title">Information Technology student at ADA University</p>
-          <div class="level-line">
-            <span class="level-label">LEVEL <strong id="player-level">1</strong></span>
-            <span class="xp-label" id="xp-label">0 / 100 XP</span>
+      </details>
+
+      <section class="game-frame" id="game-frame" aria-label="Aslan's World game">
+        <header class="game-hud">
+          <div class="world-mark">
+            <img class="world-avatar" src="assets/images/pp.jpg" alt="Portrait of Aslan Khanmammadov" data-image-fallback>
+            <span><strong>ASLAN’S WORLD</strong><small>FIELD GUIDE · 01</small></span>
           </div>
-          <div class="xp-track" id="xp-progress" role="progressbar" aria-label="Quest experience" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" aria-valuetext="0 of 100 XP">
-            <span class="xp-fill" id="xp-fill"></span>
+          <div class="hud-progress">
+            <div class="hud-stat">
+              <span>DISCOVERED</span>
+              <strong id="discovery-count">0 / 5</strong>
+            </div>
+            <div class="hud-progress-track" role="progressbar" aria-label="Main locations discovered" aria-valuemin="0" aria-valuemax="5" aria-valuenow="0" id="discovery-progress">
+              <span id="discovery-fill"></span>
+            </div>
           </div>
-          <p class="player-hint">Every first-time quest clear earns 25 XP. Your progress saves on this device.</p>
-        </div>
-        <div class="player-rank" aria-hidden="true">
-          <span>ADA</span>
-          <strong>IT</strong>
-          <span>ADVENTURER</span>
-        </div>
-      </section>
-
-      <section class="quest-section" aria-labelledby="quest-title">
-        <div class="section-heading quest-heading">
-          <div>
-            <p class="eyebrow">CHOOSE YOUR NEXT CHECKPOINT</p>
-            <h2 id="quest-title">Quest Map</h2>
+          <div class="hud-currency" aria-live="polite">
+            <span class="star-glyph" aria-hidden="true">✦</span>
+            <span><strong id="xp-count">0 XP</strong><small><span id="star-count">0</span> stars</small></span>
           </div>
-          <span class="map-coordinate" aria-hidden="true">40°24′N · 49°52′E</span>
+          <div class="hud-actions">
+            <button class="game-icon-button" id="sound-toggle" type="button" aria-pressed="false" aria-label="Turn sound on" title="Turn sound on">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9v6h4l5 4V5L7 9H3Zm13.5 3a4.5 4.5 0 0 0-2.5-4.03v8.05A4.5 4.5 0 0 0 16.5 12ZM14 3.23v2.06a7 7 0 0 1 0 13.42v2.06a9 9 0 0 0 0-17.54Z"/></svg>
+            </button>
+            <button class="game-icon-button" id="fullscreen-toggle" type="button" aria-label="Enter full screen" title="Enter full screen">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h6v2H6v4H4V4Zm10 0h6v6h-2V6h-4V4ZM4 14h2v4h4v2H4v-6Zm14 0h2v6h-6v-2h4v-4Z"/></svg>
+            </button>
+            <button class="reset-game" id="reset-game" type="button">Reset</button>
+          </div>
+        </header>
+
+        <div class="playfield" id="playfield">
+          <canvas id="world-canvas" width="960" height="600" tabindex="0" aria-label="Top-down pixel-art map. Use WASD or arrow keys to move, E to interact with nearby places.">
+            Your browser does not support canvas. Use Quick View above to read about Aslan.
+          </canvas>
+          <div class="interaction-prompt" id="interaction-prompt" role="status" aria-live="polite" hidden>
+            <span class="key-cap">E</span>
+            <span><strong>Press E to interact</strong><small id="prompt-location">Nearby location</small></span>
+          </div>
+          <div class="game-toast" id="game-toast" role="status" aria-live="polite" hidden></div>
+          <div class="completion-scene" id="completion-scene" role="status" aria-live="polite" hidden>
+            <div class="completion-stars" aria-hidden="true">✦ · ✧ · ✦</div>
+            <p class="eyebrow">A WORLD WELL WANDERED</p>
+            <h2>Every path led somewhere.</h2>
+            <p>You’ve discovered every main location. The world is still yours to explore.</p>
+            <button class="completion-continue" id="completion-continue" type="button">Keep wandering</button>
+          </div>
+          <div class="touch-controls" aria-label="Touch movement controls">
+            <button type="button" data-action="interact" aria-label="Interact with nearby location">E</button>
+            <button type="button" data-move="up" aria-label="Move up">↑</button>
+            <button type="button" data-move="left" aria-label="Move left">←</button>
+            <button type="button" data-move="down" aria-label="Move down">↓</button>
+            <button type="button" data-move="right" aria-label="Move right">→</button>
+          </div>
         </div>
-        <div class="quest-map">
-          <div class="quest-route" aria-hidden="true"></div>
-          <div class="quest-grid" id="quest-grid"></div>
+
+        <div class="game-lower">
+          <section class="map-panel" aria-labelledby="map-title">
+            <div class="panel-label-row">
+              <div><p class="eyebrow">YOU ARE HERE</p><h2 id="map-title">Pocket map</h2></div>
+              <span class="map-live-dot" aria-hidden="true"></span>
+            </div>
+            <canvas id="minimap-canvas" width="240" height="160" tabindex="0" aria-label="Interactive minimap. Click anywhere to place a waypoint."></canvas>
+            <div class="waypoint-list" id="waypoint-list" aria-label="Set a waypoint"></div>
+          </section>
+
+          <section class="field-notes" aria-labelledby="field-notes-title">
+            <div class="panel-label-row"><div><p class="eyebrow">FIELD NOTES</p><h2 id="field-notes-title">How to explore</h2></div></div>
+            <ul class="control-legend">
+              <li><span class="key-group"><kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd></span><span>Move around</span></li>
+              <li><span class="key-group"><kbd>↑</kbd><kbd>←</kbd><kbd>↓</kbd><kbd>→</kbd></span><span>Or use arrow keys</span></li>
+              <li><kbd class="single-key">E</kbd><span>Talk to a nearby place (or use the touch E button)</span></li>
+              <li><span class="touch-hint" aria-hidden="true">✥</span><span>Touch controls appear on small screens</span></li>
+            </ul>
+            <p class="field-note">Walk close to a building to reveal its marker. Gold stars are scattered along the trails. Your discoveries save on this device.</p>
+          </section>
         </div>
-        <p class="game-status" id="game-status" role="status" aria-live="polite">Choose a node to open its dossier. First visits earn XP.</p>
       </section>
 
-      <section class="skill-section" aria-labelledby="skill-title">
-        <div class="section-heading">
-          <p class="eyebrow">THE LOADOUT</p>
-          <h2 id="skill-title">Skill tree</h2>
-          <p class="section-intro">Skills I’m building and bringing to every new challenge.</p>
-        </div>
-        <div class="skill-tree" id="skill-tree"></div>
+      <section class="achievement-strip" aria-labelledby="achievement-title">
+        <div class="achievement-intro"><p class="eyebrow">TRAIL MARKS</p><h2 id="achievement-title">Keepsakes</h2><p>Small tokens from your time in this world.</p></div>
+        <ul class="achievement-list" id="achievement-list" aria-live="polite"></ul>
       </section>
 
-      <section class="trophy-section" aria-labelledby="trophy-title">
-        <div class="section-heading">
-          <p class="eyebrow">PROOF OF EXPLORATION</p>
-          <h2 id="trophy-title">Trophy shelf</h2>
-        </div>
-        <ul class="trophy-shelf" id="trophy-shelf" aria-live="polite"></ul>
-      </section>
-
-      <section class="completion-banner" id="completion-banner" aria-labelledby="completion-title" hidden>
-        <div class="completion-mark" aria-hidden="true">✦</div>
-        <div>
-          <p class="eyebrow">MAP COMPLETE · LEVEL MAX</p>
-          <h2 id="completion-title">Every corner explored.</h2>
-          <p>You found every checkpoint. Thanks for taking the tour—there’s more to come.</p>
-        </div>
-      </section>
-
-      <div class="progress-controls">
-        <p>Progress is stored locally in this browser.</p>
-        <button class="reset-button" id="reset-progress" type="button">Reset progress</button>
-      </div>
-
-      <dialog class="quest-dialog" id="quest-dialog" aria-labelledby="dialog-title">
-        <div class="confetti-layer" id="confetti-layer" aria-hidden="true"></div>
-        <button class="dialog-close" id="dialog-close" type="button" aria-label="Close quest details">×</button>
-        <p class="eyebrow" id="dialog-kicker">QUEST DOSSIER</p>
-        <h2 id="dialog-title"></h2>
+      <dialog class="location-dialog" id="location-dialog" aria-labelledby="location-title">
+        <div class="dialog-topline"><span class="dialog-category" id="dialog-category">FIELD ENTRY</span><button class="dialog-close" id="dialog-close" type="button" aria-label="Close location details">×</button></div>
+        <div class="dialog-emblem" id="dialog-emblem" aria-hidden="true">⌂</div>
+        <p class="eyebrow" id="dialog-kicker">A PLACE IN MY WORLD</p>
+        <h2 id="location-title"></h2>
         <p class="dialog-summary" id="dialog-summary"></p>
-        <dl class="quest-details" id="dialog-details"></dl>
+        <dl class="location-details" id="location-details"></dl>
+        <a class="button button-primary location-link" id="location-link" href="projects.html" hidden>Visit Projects <span aria-hidden="true">↗</span></a>
         <p class="dialog-reward" id="dialog-reward"></p>
       </dialog>
     </main>

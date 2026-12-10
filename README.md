@@ -12,9 +12,18 @@ The repository is named `aslankhanov01-dot.github.io`, so GitHub Pages serves th
 
 - Shared, responsive navigation and GitHub footer link on all pages.
 - Home page with profile introduction and interests.
-- Gamified About page with an XP-based quest map, achievements, animated skill tree, local progress saving, reset control, and completion celebration.
+- About page as **Aslan’s World — Explore My Journey**, a top-down pixel-art game with keyboard and touch movement, building collisions, five personal locations, a hidden room, collectibles, a clickable minimap, save/reset, optional sound, full-screen play, and a cinematic completion scene.
+- About Quick View that makes the personal profile available without playing.
 - Projects rendered from a JavaScript data file, with topic filtering, YouTube thumbnail fallbacks, optional local screenshots, and a privacy-enhanced embedded player.
 - Light/dark color palette, keyboard-accessible controls, reduced-motion support, page descriptions, and Open Graph metadata.
+
+## Play Aslan’s World
+
+- Move with **WASD** or the **arrow keys**; on small screens, use the on-screen directional pad.
+- Walk up to a building and press **E** (or the on-screen **E** button) to explore its details.
+- Collect the gold stars, use the pocket map to set a waypoint, and look off the marked trails for a hidden room.
+- Progress saves in this browser. Use **Reset** to start over; sound is off until enabled.
+- Open **Quick View** for the About information without entering the game.
 
 ## Project structure
 
@@ -56,7 +65,7 @@ Serving the files locally ensures JavaScript modules and browser storage work as
 
 - HTML5 and CSS3
 - Vanilla JavaScript ES modules
-- Browser APIs: `localStorage`, `IntersectionObserver`, and `<dialog>`
+- Browser APIs: Canvas 2D, `localStorage`, `<dialog>`, pointer and keyboard events, optional Web Audio, and the Fullscreen API
 - Google Fonts and YouTube's privacy-enhanced embed host
 - GitHub Pages for static hosting
 
@@ -64,9 +73,9 @@ Serving the files locally ensures JavaScript modules and browser storage work as
 
 - The portrait is stored at `assets/images/pp.jpg`.
 - The footer and Open Graph URLs point to the live GitHub repository and Pages site.
-- Replace the bracketed prompts in `assets/js/projects-data.js` with your own project details.
+- Update project descriptions and tags in `assets/js/projects-data.js` as your work evolves.
 - For a project screenshot, put the image in `assets/images/projects/` and set that object's `image` field to its relative path.
 
 ## AI use
 
-AI assistance was used to scaffold and refine the page structure, styles, and vanilla JavaScript interactions, and to review the project documentation. The site owner should review and personalize all content, especially project descriptions, before submission or publication.
+AI assistance was used to implement and refine the site structure, styles, vanilla JavaScript interactions, and the About-page canvas game, including its world rendering, movement, collision handling, and progress systems. AI was also used to review the project documentation. The About game uses the personal information supplied for the portfolio; no additional personal qualifications or achievements were invented. The site owner should review the code and content before submission or publication.
