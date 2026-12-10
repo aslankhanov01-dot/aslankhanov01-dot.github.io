@@ -547,7 +547,7 @@ if (
     nearbyLocation = nearest;
     interactionPrompt.hidden = !nearest;
     if (nearest) {
-      promptLocation.textContent = nearest.secret ? "A quiet room, hidden from the map" : nearest.placeName || nearest.title;
+      promptLocation.textContent = nearest.secret ? "Hidden Secret Room" : nearest.placeName || nearest.title;
     }
   }
 
@@ -600,7 +600,7 @@ if (
     dialogSummary.textContent = location.summary;
     dialogEmblem.textContent = location.icon || "✦";
     dialogCategory.textContent = location.secret ? "HIDDEN ENTRY" : "FIELD ENTRY";
-    dialogKicker.textContent = location.secret ? "YOU FOUND A SECRET" : "A PLACE IN MY WORLD";
+    dialogKicker.textContent = location.secret ? "YOU FOUND A SECRET" : "LOCATION DETAILS";
     dialogReward.textContent = isNew
       ? `New discovery · +${location.secret ? SECRET_XP : LOCATION_XP} XP${wasSaved ? " · Progress saved" : " · Progress may not persist"}`
       : "You’ve already discovered this place. Take another look around.";
@@ -670,10 +670,10 @@ if (
     waypoint = {
       x: Math.max(0, Math.min(1, mapX)) * WORLD.width,
       y: Math.max(0, Math.min(1, mapY)) * WORLD.height,
-      label: "Trail waypoint"
+      label: "Map waypoint"
     };
     waypointList.querySelectorAll(".waypoint-button").forEach((button) => button.setAttribute("aria-pressed", "false"));
-    showToast("Waypoint placed. Follow the gold marker on the trail.");
+    showToast("Waypoint placed. Follow the gold marker on the map.");
     renderMiniMap();
   }
 
@@ -813,7 +813,7 @@ if (
     updateAchievements();
     updateCamera();
     renderMiniMap();
-    showToast(cleared ? "World reset. A new journey begins." : "World reset for this visit, but saved data could not be cleared.");
+    showToast(cleared ? "World reset. Exploration progress cleared." : "World reset for this visit, but saved data could not be cleared.");
     canvas.focus();
   }
 

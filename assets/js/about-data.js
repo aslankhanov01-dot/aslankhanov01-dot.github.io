@@ -4,7 +4,7 @@ export const aboutGameData = {
       id: "education",
       title: "Education",
       icon: "⌂",
-      summary: "The path I'm taking through information technology.",
+      summary: "I'm studying Information Technology at ADA University, where I started my bachelor's degree in 2026.",
       details: [
         { label: "Institution", value: "ADA University" },
         { label: "Program", value: "Bachelor's degree in Information Technology" },
@@ -15,7 +15,7 @@ export const aboutGameData = {
       id: "skills",
       title: "Skills",
       icon: "⌘",
-      summary: "Tools and strengths I'm developing along the way.",
+      summary: "Python is one of the programming languages I'm currently working with. I'm also learning HTML and CSS and have experience using Microsoft Excel.",
       details: [
         { label: "Technical", value: "Python (Intermediate), HTML/CSS (Beginner), Microsoft Excel" },
         { label: "Strengths", value: "Problem-solving, teamwork" }
@@ -25,7 +25,7 @@ export const aboutGameData = {
       id: "languages",
       title: "Languages",
       icon: "Aa",
-      summary: "A few of the languages I use to connect with people.",
+      summary: "My native language is Azerbaijani, and I also speak English at an intermediate level.",
       details: [
         { label: "Azerbaijani", value: "Native" },
         { label: "English", value: "Intermediate" }
@@ -35,7 +35,7 @@ export const aboutGameData = {
       id: "interests",
       title: "Interests & Fun Facts",
       icon: "✳",
-      summary: "What I like exploring when I'm not in class.",
+      summary: "I enjoy learning about technology, especially programming and AI. Outside university, I like football and watching movies.",
       details: [
         { label: "Tech", value: "Programming, artificial intelligence, web development, and new technologies" },
         { label: "Off-screen", value: "Football and watching movies" }
@@ -45,9 +45,9 @@ export const aboutGameData = {
       id: "projects",
       title: "Project Center",
       icon: "◇",
-      summary: "A gateway to my project archive.",
+      summary: "During my SITE 1101 course, I worked on logic gates, artificial intelligence, and robotics projects with my teammates. These projects gave me practical experience with the topics we studied.",
       details: [
-        { label: "Explore", value: "Visit the Projects page to browse my featured work." }
+        { label: "Explore", value: "Open the Projects page to read about my three projects." }
       ],
       href: "projects.html",
       linkLabel: "Visit Projects"
@@ -57,7 +57,7 @@ export const aboutGameData = {
     id: "secret-room",
     title: "Secret Room",
     icon: "✦",
-    summary: "A little reward for taking the scenic route.",
+    summary: "You found my secret room! I added this hidden location to make exploring my portfolio a little more interesting. Thanks for taking the time to look around.",
     details: [
       { label: "Discovery", value: "You found the hidden room. Curiosity is its own reward." }
     ]
