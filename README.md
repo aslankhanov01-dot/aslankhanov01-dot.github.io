@@ -4,9 +4,9 @@ A static, responsive portfolio created for SITE 1101: Principles of Information 
 
 ## Live demo
 
-https://[USERNAME].github.io/[REPO]/
+https://aslankhanov01-dot.github.io/
 
-Replace `[USERNAME]` and `[REPO]` with the GitHub account and repository name. For a repository named `[USERNAME].github.io`, the site is served from the domain root.
+The repository is named `aslankhanov01-dot.github.io`, so GitHub Pages serves the site from the domain root.
 
 ## Features
 
@@ -63,7 +63,7 @@ Serving the files locally ensures JavaScript modules and browser storage work as
 ## Personalize before publishing
 
 - The portrait is stored at `assets/images/pp.jpg`.
-- Replace `[USERNAME]` and `[REPO]` in the footer and Open Graph URLs.
+- The footer and Open Graph URLs point to the live GitHub repository and Pages site.
 - Replace the bracketed prompts in `assets/js/projects-data.js` with your own project details.
 - For a project screenshot, put the image in `assets/images/projects/` and set that object's `image` field to its relative path.
 
