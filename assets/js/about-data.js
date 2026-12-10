@@ -24,7 +24,7 @@ export const aboutGameData = {
     {
       id: "languages",
       title: "Languages",
-      icon: "文",
+      icon: "Aa",
       summary: "A few of the languages I use to connect with people.",
       details: [
         { label: "Azerbaijani", value: "Native" },

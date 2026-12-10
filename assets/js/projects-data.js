@@ -1,7 +1,7 @@
 export const projects = [
   {
     title: "Logic Gates",
-    description: "Logic gates are tiny components with a big role in digital systems. In this project, I [nə etdim] with [hansı alətlər]. I explored how inputs and outputs shape the result of a logic operation. My main takeaway was [nə öyrəndim].",
+    description: "Logic gates are the small building blocks behind every digital system. With my team, I built NOT, AND, OR and XOR gates on a breadboard and used LEDs to show each output. We filled in a truth table for every gate and tested all input combinations to check that the circuit behaved as expected. The project helped me see how simple on/off decisions combine into the logic of a computer.",
     tags: ["Logic Gates", "Digital Systems", "SITE 1101"],
     videoUrl: "https://youtu.be/cE2b93gYQ6U",
     videoId: "cE2b93gYQ6U",
@@ -10,7 +10,7 @@ export const projects = [
   },
   {
     title: "Hour of AI (Hour of Code)",
-    description: "Hour of AI paired a short, hands-on activity with ideas about artificial intelligence. I [nə etdim] using [hansı alətlər]. The project gave me a way to try the ideas myself rather than only read about them. I came away with [nə öyrəndim].",
+    description: "Hour of AI is a one-hour introduction to artificial intelligence through hands-on activities. Our team ran a session for a group of school students, who tried the activities themselves instead of only listening to an explanation, and they received certificates at the end. Teaching others showed me how much clearer an idea becomes when you have to explain it in simple words.",
     tags: ["Artificial Intelligence", "Coding", "SITE 1101"],
     videoUrl: "https://youtu.be/zG0UxijojDQ",
     videoId: "zG0UxijojDQ",
@@ -19,7 +19,7 @@ export const projects = [
   },
   {
     title: "Robotics",
-    description: "Robotics connects code, machines, and decisions in the real world. I [nə etdim] using [hansı alətlər]. I focused on how a sequence of instructions can change what a robot does. The most useful lesson for me was [nə öyrəndim].",
+    description: "This project brought code, machines and decision-making together. Our team programmed small robots to follow a sequence of instructions and tested how changing the sequence changed their actions. We presented our work with a hand-made board. The most useful lesson was that a robot does exactly what its instructions say, so clear steps matter.",
     tags: ["Robotics", "Automation", "SITE 1101"],
     videoUrl: "https://youtu.be/d3MjIzKSVVE",
     videoId: "d3MjIzKSVVE",

@@ -33,7 +33,7 @@ assets/
       projects.css
   images/
     favicon.svg
-    pp.jpeg                 # Add your portrait
+    pp.jpg                  # Your portrait
     projects/               # Optional local project screenshots
   js/
     about-data.js
@@ -42,7 +42,6 @@ assets/
     nav.js
     projects-data.js
     projects.js
-  resume.pdf                # Add your resume PDF
 ```
 
 ## Run locally
@@ -63,7 +62,7 @@ Serving the files locally ensures JavaScript modules and browser storage work as
 
 ## Personalize before publishing
 
-- Add your portrait as `assets/images/pp.jpeg` and your resume as `assets/resume.pdf`.
+- The portrait is stored at `assets/images/pp.jpg`.
 - Replace `[USERNAME]` and `[REPO]` in the footer and Open Graph URLs.
 - Replace the bracketed prompts in `assets/js/projects-data.js` with your own project details.
 - For a project screenshot, put the image in `assets/images/projects/` and set that object's `image` field to its relative path.
